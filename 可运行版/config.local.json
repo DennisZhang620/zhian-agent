@@ -1,0 +1,6 @@
+{
+  "provider": "deepseek",
+  "llm_key": "",
+  "llm_model": "deepseek-chat",
+  "_note": "填入你自己的 API Key 后重启服务即可使用大模型；留空仍可使用检索、批阅、学情、练习（对话走本地演示回答）"
+}
